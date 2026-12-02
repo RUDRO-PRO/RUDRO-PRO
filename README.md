@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://rudro-me.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-ea580c?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://reconnect-network.vercel.app/"><img src="https://img.shields.io/badge/RECONNECT-Live%20App-111111?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://hackmate-tech.vercel.app"><img src="https://img.shields.io/badge/HackMate-Live%20App-111111?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/rudro-chakraborty"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:rudrochakraborty28@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://wa.me/918697355522"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
@@ -62,6 +63,7 @@ From engineering memory-safe console databases with custom access controls to bu
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 **AI, Hardware & Tools**  
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
@@ -89,13 +91,19 @@ From engineering memory-safe console databases with custom access controls to bu
 - **Tech Stack:** React, Node.js, Express.js, MongoDB Atlas, Google OAuth, Vercel
 - **Highlights:** Real-time messaging, AI proof-of-work verification across GitHub/LinkedIn/LeetCode, 0–100 Hackathon **Squad Balancer** scoring, and collaborative team workspaces.
 
-#### 3. 🤖 **Rudro-ForgeAI (`RUDROFORGE-AI`)**
+#### 3. ⚡ **HackMate — Zero-Install Hackathon Judging & Scorecard Platform**
+*An offline-first, multi-round hackathon management, judging, and private team scorecard ecosystem built for real college events.*
+- **Live Portal:** 🌐 [hackmate-tech.vercel.app](https://hackmate-tech.vercel.app) · **Repo:** [RUDRO-PRO/HACKMATE](https://github.com/RUDRO-PRO/HACKMATE)
+- **Tech Stack:** Next.js, TypeScript, Tailwind CSS, Node.js, Express.js, MongoDB (GridFS), IndexedDB, Vercel & Render
+- **Highlights:** Flexible room/table CSV roster mapping with printable **Smart URL Table QRs**, zero-install offline PWA for judges & mentors (30s voice notes + IndexedDB auto-sync), **Judge-Wise Z-Score Normalization**, anonymized AI scorecards with GitHub auto-audits, and organizer-uploaded custom per-member certificates.
+
+#### 4. 🤖 **Rudro-ForgeAI (`RUDROFORGE-AI`)**
 *An advanced AI-powered web workspace and social media content dashboard designed to integrate smart workflows, data interaction, and seamless prompt processing.*
 - **Live Portal:** 🌐 [rudroforge-ai1.vercel.app/dashboard](https://rudroforge-ai1.vercel.app/dashboard)
 - **Tech Stack:** Next.js, React, Supabase, Tailwind CSS, API Routing, Vercel
 - **Highlights:** Responsive, dynamic dashboard layout built for real-time AI interaction, automated response processing, and optimized frontend routing.
 
-#### 4. ❤️ **FOR-YOUR-LOVE — AI-Powered Celebratory & Greeting Portal**
+#### 5. ❤️ **FOR-YOUR-LOVE — AI-Powered Celebratory & Greeting Portal**
 *An interactive web platform designed to create personalized thematic media and custom greetings for couples.*
 - **Live Portal:** 🌐 [rudro-pro.github.io/FOR-YOUR-LOVE](https://rudro-pro.github.io/FOR-YOUR-LOVE/)
 - **Contextual Generation Engine:** Captures multi-user inputs (names, custom occasions, tones) and leverages generative AI to compose custom long-form letters, texts, or birthday milestones wrapped in visual themes.
