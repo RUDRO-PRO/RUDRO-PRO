@@ -81,7 +81,7 @@ From engineering memory-safe console databases with custom access controls to bu
 
 #### 1. 🌐 **Personal Portfolio (`PORTFOLIO`)**
 *A dark cosmic, high-contrast developer portfolio built to showcase full-stack systems, AI builds, hackathon leadership, and interactive 3D/globe visuals.*
-- **Live Portal:** 🌐 [rudro-me.vercel.app](https://rudro-me.vercel.app) · **Repo:** [RUDRO-PRO/PORTFOLIO](https://github.com/RUDRO-PRO/PORTFOLIO)
+- **Live Portal:** 🌐 [rudroo.me](https://www.rudroo.me) · **Repo:** [RUDRO-PRO/PORTFOLIO](https://github.com/RUDRO-PRO/PORTFOLIO)
 - **Tech Stack:** React, Vite, Tailwind CSS, Interactive Canvas / Globe Visualization, Vercel
 - **Highlights:** Custom floating pill dock, interactive drag-to-rotate world globe marking Kolkata, dynamic route titles, and smooth GPU-composited motion.
 
