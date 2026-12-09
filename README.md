@@ -35,7 +35,7 @@ From engineering memory-safe console databases with custom access controls to bu
 - **Backend Servers & API Architecture:** Engineering robust Python/FastAPI and Node.js/Express gateways to bridge hardware and software nodes. Implementing secure, low-latency data pipelines, multi-provider LLM fallback chains, real-time web scraping engines, and in-memory context accumulators.
 - **Embedded Systems & Hardware:** Engineering C/C++ and Java logic for custom hardware, integrating spatial sensor arrays, and calibrating localized haptic feedback using **Arduino Uno, ESP32, and Raspberry Pi**.
 - **Full-Stack Web Development:** Building dynamic, AI-integrated user interfaces and responsive web applications backed by secure data management systems (**MongoDB, Supabase, MySQL**).
-- **Core Software Foundations:** Actively strengthening computational thinking through Data Structures & Algorithms (**DSA** on LeetCode in C++ & C), Object-Oriented Programming (**OOP**) via Java, and custom console/database systems with File I/O algorithms.
+- **Core Software Foundations:** Actively strengthening computational thinking through Data Structures & Algorithms (**DSA** on LeetCode in C++ & C), Object-Oriented Programming (**OOP**) via Java, and custom console/database systems with File I/O algorithms..
 
 ---
 
