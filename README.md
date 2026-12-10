@@ -107,7 +107,7 @@ From engineering memory-safe console databases with custom access controls to bu
 *An interactive web platform designed to create personalized thematic media and custom greetings for couples.*
 - **Live Portal:** 🌐 [rudro-pro.github.io/FOR-YOUR-LOVE](https://rudro-pro.github.io/FOR-YOUR-LOVE/)
 - **Contextual Generation Engine:** Captures multi-user inputs (names, custom occasions, tones) and leverages generative AI to compose custom long-form letters, texts, or birthday milestones wrapped in visual themes.
-- **Media Editing Canvas:** Integrated media canvas where users can attach custom images, format layouts, and download stylized greeting files directly.
+- **Media Editing Canvas:** Integrated media canvas where users can attach custom images, format layouts, and download stylized greeting files directly..
 
 ---
 
