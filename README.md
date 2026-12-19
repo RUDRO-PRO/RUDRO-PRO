@@ -20,7 +20,7 @@
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 A bit About Me
 
 > *"Software is just theory until it interacts with the physical world."*
 
